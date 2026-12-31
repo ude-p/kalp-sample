@@ -1,0 +1,12 @@
+workload:
+  web:
+    image:
+      url: nginx:alpine
+    replicas: 1
+    ports:
+      - 80
+    mounts:
+      data: /data
+
+volume:
+  data: 1Gi
